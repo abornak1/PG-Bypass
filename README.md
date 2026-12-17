@@ -11,7 +11,7 @@ and also fixed some issues.
 Also, do **not** run this if hypervisor-based security features are running! It
 will crash due to [`Util\Memory.cpp`](Util/Memory.cpp).
 
-**Disclaimer:** This is only for educational purposes only.
+**Disclaimer:** This is for educational purposes only.
 
 If you crashed with `0x109`, `CRITICAL_STRUCTURE_CORRUPTION`, 
 please create issue with your windows version and explain exeactly what happen , you also create issue here [original developer's repo](https://github.com/NeoMaster831/kurasagi/issues).
