@@ -3,7 +3,6 @@
 > **PatchGuard Bypass**
 >
 > PG-Bypass aims to bypass (PatchGuard) at runtime on Windows 10 `22H2` and Windows 11 `21H2` through `26H2`.
->
 > - HVCI has to be disabled when loading the driver or it will BSOD !!  
 > - You can use [kdmapper](https://github.com/TheCruZ/kdmapper) to load the driver
 
